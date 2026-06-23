@@ -1,0 +1,263 @@
+Phase 1: Data Collection
+Folder
+1_Data_Collection/
+Your task
+
+Collect stock market data.
+
+Use stocks like:
+
+RELIANCE.NS
+TCS.NS
+INFY.NS
+HDFCBANK.NS
+ICICIBANK.NS
+Output files
+raw_stock_data/reliance_raw.csv
+raw_stock_data/tcs_raw.csv
+raw_stock_data/infy_raw.csv
+collected_data.xlsx
+What this phase does
+
+It downloads:
+
+Date
+Open
+High
+Low
+Close
+Volume
+Stock Symbol
+Company Name
+Phase 2: Data Preprocessing
+Folder
+2_Data_Preprocessing/
+Your task
+
+Clean raw stock data.
+
+Cleaning steps
+Remove missing values
+Remove duplicate rows
+Convert Date column into proper date format
+Rename columns
+Sort data by Stock Symbol and Date
+Output files
+cleaned_data/cleaned_stock_data.csv
+cleaned_data/cleaned_stock_data.xlsx
+Final cleaned columns
+date
+stock_symbol
+company_name
+open_price
+high_price
+low_price
+close_price
+volume
+Phase 3: SQL Database
+Folder
+3_SQL_Database/
+Your task
+
+Create SQL database and tables.
+
+Tables
+stocks
+stock_prices
+portfolio
+predictions
+technical_indicators
+Main purpose
+
+SQL stores your cleaned stock data in a structured format.
+
+Output files
+sql_scripts/create_database.sql
+sql_scripts/create_tables.sql
+sql_scripts/insert_stock_data.sql
+Phase 4: Feature Engineering
+Folder
+4_Feature_Engineering/
+Your task
+
+Create new useful columns for analysis and prediction.
+
+Features to create
+daily_return
+price_change
+return_percentage
+moving_average_20
+moving_average_50
+RSI
+MACD
+signal_line
+bollinger_upper
+bollinger_lower
+volatility
+Output files
+engineered_features/stock_features.csv
+engineered_features/stock_features.xlsx
+Phase 5: Machine Learning
+Folder
+5_Machine_Learning/
+Your task
+
+Train models for stock trend prediction.
+
+Models
+Random Forest
+XGBoost
+LSTM
+Input columns
+open_price
+high_price
+low_price
+close_price
+volume
+daily_return
+moving_average_20
+moving_average_50
+RSI
+MACD
+volatility
+Target column
+trend
+
+Trend values:
+
+UP
+DOWN
+STABLE
+Output files
+models/random_forest_model.pkl
+models/xgboost_model.pkl
+models/lstm_model.h5
+prediction_output/stock_predictions.csv
+prediction_output/buy_sell_signals.csv
+Phase 6: Portfolio Analysis
+Folder
+6_Portfolio_Analysis/
+Your task
+
+Analyze investment performance.
+
+Required columns
+investor_id
+stock_symbol
+quantity
+buy_price
+buy_date
+current_price
+investment_value
+current_value
+profit_loss
+return_percentage
+risk_score
+Output files
+portfolio_data/investor_portfolio.csv
+portfolio_data/investment_report.xlsx
+Phase 7: Sentiment Analysis
+Folder
+7_Sentiment_Analysis/
+Your task
+
+Analyze stock-related news sentiment.
+
+Sentiment output
+Positive
+Negative
+Neutral
+Sentiment Score
+Output file
+sentiment_output/sentiment_score.csv
+Phase 8: Excel Reports
+Folder
+8_Excel_Reports/
+Your task
+
+Create Excel reports for manual analysis.
+
+Reports
+stock_analysis_report.xlsx
+portfolio_report.xlsx
+prediction_report.xlsx
+technical_indicator_report.xlsx
+buy_sell_signal_report.xlsx
+Phase 9: Power BI Dashboard
+Folder
+9_PowerBI_Dashboard/
+Your task
+
+Create dashboard using final dataset.
+
+Dashboard pages
+Page 1: Market Overview
+Page 2: Stock Trend Analysis
+Page 3: Buy/Sell Signal Dashboard
+Page 4: Portfolio Performance
+Page 5: Prediction Dashboard
+Power BI input file
+powerbi_dataset/final_stock_dataset.xlsx
+Phase 10: Model Deployment
+Folder
+10_Model_Deployment/
+Your task
+
+Deploy prediction model using Flask or Streamlit.
+
+Options
+Flask API
+Streamlit App
+Output
+User enters stock data
+Model predicts UP / DOWN / STABLE
+App shows Buy / Sell / Hold signal
+Phase 11: Documentation
+Folder
+11_Project_Documentation/
+Your task
+
+Prepare final project documents.
+
+Files
+README.md
+project_report.pdf
+architecture_diagram.png
+workflow_diagram.png
+presentation.pptx
+project_abstract.docx
+Phase 12: Logs and Monitoring
+Folder
+12_Logs_and_Monitoring/
+Your task
+
+Store project logs.
+
+Logs
+training_logs
+prediction_logs
+error_logs
+Final Working Flow
+1_Data_Collection
+        ↓
+2_Data_Preprocessing
+        ↓
+3_SQL_Database
+        ↓
+4_Feature_Engineering
+        ↓
+5_Machine_Learning
+        ↓
+6_Portfolio_Analysis
+        ↓
+7_Sentiment_Analysis
+        ↓
+8_Excel_Reports
+        ↓
+9_PowerBI_Dashboard
+        ↓
+10_Model_Deployment
+        ↓
+11_Project_Documentation
+        ↓
+12_Logs_and_Monitoring

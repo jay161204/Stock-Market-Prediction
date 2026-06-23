@@ -1,0 +1,23 @@
+
+=========================================
+Training Time : 2026-06-08 19:19:35.542820
+
+Model : Random Forest
+
+Accuracy : 0.36673625608907445
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+        DOWN       0.38      0.91      0.53       540
+      STABLE       0.25      0.08      0.12       330
+          UP       0.36      0.01      0.03       567
+
+    accuracy                           0.37      1437
+   macro avg       0.33      0.34      0.23      1437
+weighted avg       0.34      0.37      0.24      1437
+
+
+=========================================
+

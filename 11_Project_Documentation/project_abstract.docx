@@ -1,0 +1,11 @@
+ABSTRACT
+
+The AI-Powered Stock Market Analytics and Prediction System is designed to analyze historical stock market data and predict future market trends using Machine Learning techniques. The system integrates data preprocessing, feature engineering, technical analysis, portfolio evaluation, sentiment analysis, and predictive modeling into a single platform.
+
+Historical stock data is cleaned and transformed into structured datasets. Technical indicators such as Moving Averages, RSI, MACD, Bollinger Bands, and Volatility are generated to improve predictive performance. Multiple machine learning algorithms including Random Forest, XGBoost, and LSTM are trained to classify stock movements into UP, DOWN, or STABLE categories.
+
+The system also generates BUY, SELL, and HOLD recommendations based on prediction results. Portfolio analysis is performed to evaluate investment performance, profit/loss, and risk metrics. Sentiment analysis of stock-related news is conducted to understand market behavior.
+
+Interactive dashboards are developed using Power BI to visualize market trends, technical indicators, predictions, and portfolio performance. Finally, Flask and Streamlit are used to deploy the prediction system as a user-friendly web application.
+
+This project demonstrates the practical implementation of Artificial Intelligence, Machine Learning, Data Analytics, and Business Intelligence technologies in financial market analysis and decision support.

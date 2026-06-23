@@ -1,0 +1,73 @@
+Page 1: Market Overview
+KPIs
+Total Stocks
+Average Close Price
+Total Volume
+Top Gaining Stock
+Top Losing Stock
+Visuals
+Line Chart: date vs close_price
+Bar Chart: stock_symbol vs return_percentage
+Card: total volume
+Slicer: stock_symbol
+Slicer: date
+
+Page 2: Stock Trend Analysis
+Visuals
+Line Chart: date vs close_price
+Line Chart: moving_average_20 and moving_average_50
+Column Chart: date vs volume
+Line Chart: date vs daily_return
+Slicers
+stock_symbol
+date
+
+Page 3: Buy/Sell Signal Dashboard
+KPIs
+Total BUY Signals
+Total SELL Signals
+Total HOLD Signals
+Average Confidence Score
+Visuals
+Pie Chart: signal count
+Table: date, stock_symbol, predicted_trend, signal, confidence_score
+Line Chart: MACD vs signal_line
+Gauge: RSI
+
+Page 4: Portfolio Performance
+KPIs
+Total Investment Value
+Current Portfolio Value
+Total Profit/Loss
+Average Return %
+Visuals
+Bar Chart: stock_symbol vs profit_loss
+Column Chart: stock_symbol vs current_value
+Table: investor_id, stock_symbol, quantity, buy_price, current_price, profit_loss
+Donut Chart: stock_symbol vs current_value
+
+Page 5: Prediction Dashboard
+KPIs
+Predicted UP Count
+Predicted DOWN Count
+Predicted STABLE Count
+Average Confidence Score
+Visuals
+Pie Chart: predicted_trend count
+Table: stock_symbol, close_price, predicted_trend, confidence_score
+Bar Chart: stock_symbol vs confidence_score
+Line Chart: date vs close_price
+Final Output
+9_PowerBI_Dashboard/
+│
+├── stock_market_dashboard.pbix
+│
+├── dashboard_screenshots/
+│   ├── market_overview.png
+│   ├── trend_analysis.png
+│   ├── buy_sell_dashboard.png
+│   ├── portfolio_dashboard.png
+│   └── prediction_dashboard.png
+│
+└── powerbi_dataset/
+    └── final_stock_dataset.xlsx

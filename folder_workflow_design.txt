@@ -1,0 +1,159 @@
+Stock-Market-Analytics-Prediction-System/
+│
+├── 1_Data_Collection/
+│   ├── raw_stock_data/
+│   │   ├── reliance_raw.csv
+│   │   ├── tcs_raw.csv
+│   │   └── infy_raw.csv
+│   │
+│   ├── api_scripts/
+│   │   ├── fetch_stock_data.py
+│   │   ├── alpha_vantage_api.py
+│   │   └── yahoo_finance_api.py
+│   │
+│   └── collected_data.xlsx
+│
+├── 2_Data_Preprocessing/
+│   ├── cleaned_data/
+│   │   ├── cleaned_stock_data.csv
+│   │   └── cleaned_stock_data.xlsx
+│   │
+│   ├── preprocessing_scripts/
+│   │   ├── remove_nulls.py
+│   │   ├── data_cleaning.py
+│   │   ├── duplicate_removal.py
+│   │   └── format_date_columns.py
+│   │
+│   └── preprocessing_notebook.ipynb
+│
+├── 3_SQL_Database/
+│   ├── sql_scripts/
+│   │   ├── create_database.sql
+│   │   ├── create_tables.sql
+│   │   ├── insert_stock_data.sql
+│   │   ├── portfolio_queries.sql
+│   │   └── prediction_queries.sql
+│   │
+│   ├── database_backup/
+│   │   └── stock_market_backup.sql
+│   │
+│   └── er_diagram/
+│       └── stock_market_er_diagram.png
+│
+├── 4_Feature_Engineering/
+│   ├── engineered_features/
+│   │   ├── stock_features.csv
+│   │   └── stock_features.xlsx
+│   │
+│   ├── feature_scripts/
+│   │   ├── moving_average.py
+│   │   ├── rsi_calculation.py
+│   │   ├── macd_calculation.py
+│   │   ├── bollinger_bands.py
+│   │   ├── volatility.py
+│   │   └── daily_return.py
+│   │
+│   └── feature_engineering.ipynb
+│
+├── 5_Machine_Learning/
+│   ├── models/
+│   │   ├── random_forest_model.pkl
+│   │   ├── xgboost_model.pkl
+│   │   ├── lstm_model.h5
+│   │   └── scaler.pkl
+│   │
+│   ├── training_scripts/
+│   │   ├── train_random_forest.py
+│   │   ├── train_xgboost.py
+│   │   ├── train_lstm.py
+│   │   ├── hyperparameter_tuning.py
+│   │   └── model_evaluation.py
+│   │
+│   ├── prediction_output/
+│   │   ├── stock_predictions.csv
+│   │   ├── buy_sell_signals.csv
+│   │   └── future_forecast.xlsx
+│   │
+│   └── ml_notebooks/
+│       ├── random_forest.ipynb
+│       ├── xgboost.ipynb
+│       └── lstm_forecasting.ipynb
+│
+├── 6_Portfolio_Analysis/
+│   ├── portfolio_data/
+│   │   ├── investor_portfolio.csv
+│   │   └── investment_report.xlsx
+│   │
+│   ├── portfolio_scripts/
+│   │   ├── portfolio_return.py
+│   │   ├── risk_analysis.py
+│   │   ├── profit_loss.py
+│   │   └── portfolio_growth.py
+│   │
+│   └── portfolio_analysis.ipynb
+│
+├── 7_Sentiment_Analysis/
+│   ├── news_data/
+│   │   ├── stock_news.csv
+│   │   └── twitter_sentiment.csv
+│   │
+│   ├── sentiment_scripts/
+│   │   ├── news_scraping.py
+│   │   ├── sentiment_analysis.py
+│   │   └── vader_sentiment.py
+│   │
+│   └── sentiment_output/
+│       └── sentiment_score.csv
+│
+├── 8_Excel_Reports/
+│   ├── stock_analysis_report.xlsx
+│   ├── portfolio_report.xlsx
+│   ├── prediction_report.xlsx
+│   ├── technical_indicator_report.xlsx
+│   └── buy_sell_signal_report.xlsx
+│
+├── 9_PowerBI_Dashboard/
+│   ├── stock_market_dashboard.pbix
+│   ├── dashboard_screenshots/
+│   │   ├── market_overview.png
+│   │   ├── trend_analysis.png
+│   │   ├── buy_sell_dashboard.png
+│   │   ├── portfolio_dashboard.png
+│   │   └── prediction_dashboard.png
+│   │
+│   └── powerbi_dataset/
+│       ├── final_stock_dataset.csv
+│       └── final_stock_dataset.xlsx
+│
+├── 10_Model_Deployment/
+│   ├── flask_api/
+│   │   ├── app.py
+│   │   ├── requirements.txt
+│   │   └── prediction_api.py
+│   │
+│   ├── streamlit_app/
+│   │   ├── app.py
+│   │   ├── stock_prediction_ui.py
+│   │   └── dashboard_ui.py
+│   │
+│   └── deployment_files/
+│       ├── Dockerfile
+│       ├── runtime.txt
+│       └── Procfile
+│
+├── 11_Project_Documentation/
+│   ├── README.md
+│   ├── project_report.pdf
+│   ├── architecture_diagram.png
+│   ├── workflow_diagram.png
+│   ├── presentation.pptx
+│   └── project_abstract.docx
+│
+├── 12_Logs_and_Monitoring/
+│   ├── training_logs/
+│   ├── prediction_logs/
+│   └── error_logs/
+│
+├── requirements.txt
+├── main.py
+└── .gitignore
