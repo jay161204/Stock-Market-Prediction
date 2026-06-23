@@ -1,0 +1,1 @@
+python version 3.11 or less of 3.11 is required for this project
